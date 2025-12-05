@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.parent{
+    background-color: rgb(23, 9, 211);
+    display: flex;
+    height: 220px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.box{
+    color: #fdfdfd;
+    font-size: 30px;
+    width: 100px;
+    height: 100px;
+    background-color: rgb(19, 116, 155);
+}
+
+.box2{
+    width: 120px;
+    height: 120px;
+    background-color: rgb(36, 77, 214);
+}
+
+.box3{
+    width: 140px;
+    height: 140px;
+    background-color: rgb(16, 54, 182);
+
+}
+
+.box4{
+    width: 160px;
+    height: 160px;
+    background-color: rgb(8, 84, 248);
+}
+
